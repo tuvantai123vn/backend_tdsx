@@ -1,0 +1,44 @@
+{
+  "orders": [
+    {
+      "id": "D001",
+      "itemCode": "MH-001",
+      "customer": "A Corp",
+      "dept": "in",
+      "dueDate": "2025-09-16",
+      "planPer8h": 100,
+      "totalPlan": 1000,
+      "status": "Đang làm"
+    },
+    {
+      "id": "D002",
+      "itemCode": "MH-002",
+      "customer": "B Co",
+      "dept": "sinh_quan",
+      "dueDate": "2025-09-17",
+      "planPer8h": 80,
+      "totalPlan": 800,
+      "status": "Chờ"
+    }
+  ],
+  "progresses": [],
+  "users": [
+    {
+      "username": "in01",
+      "password": "123456",
+      "role": "in",
+      "dept": "in"
+    },
+    {
+      "username": "sinhquan01",
+      "password": "123456",
+      "role": "sinh_quan"
+    },
+    {
+      "username": "chuquan",
+      "password": "123456",
+      "role": "chu_quan"
+    }
+  ],
+  "audits": []
+}
